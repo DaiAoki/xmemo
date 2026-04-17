@@ -42,7 +42,7 @@ Changes will be reflected in this document with an updated date.
 
 ## Contact
 
-For questions, please open an issue on the [GitHub repository](https://github.com/your-username/xmemo).
+For questions, please open an issue on the [GitHub repository](https://github.com/daiaoki/xmemo).
 
 ---
 
@@ -90,4 +90,4 @@ xmemo は第三者のサービス、API、SDK を一切使用しません。
 
 ## お問い合わせ
 
-ご質問は [GitHub リポジトリ](https://github.com/your-username/xmemo) で Issue を作成してください。
+ご質問は [GitHub リポジトリ](https://github.com/daiaoki/xmemo) で Issue を作成してください。

@@ -29,7 +29,7 @@ When you follow many people, it's easy to forget: "Who is this person?" or "What
 1. Clone this repository
 
 ```bash
-git clone https://github.com/your-username/xmemo.git
+git clone https://github.com/daiaoki/xmemo.git
 ```
 
 2. Open `chrome://extensions` in Chrome
@@ -42,11 +42,15 @@ git clone https://github.com/your-username/xmemo.git
 - No data is sent to any external server
 - No analytics or tracking
 
-See [Privacy Policy](docs/privacy-policy.md) for details.
+See [Privacy Policy](https://daiaoki.github.io/xmemo/privacy-policy) for details.
 
 ### Development
 
 See [docs/setup.md](docs/setup.md) for local development instructions.
+
+### Contributing
+
+Issues and pull requests are welcome on [GitHub](https://github.com/daiaoki/xmemo).
 
 ### License
 
@@ -79,7 +83,7 @@ X (旧Twitter) のユーザーについてメモを記録し、タイムライ�
 1. このリポジトリをクローン
 
 ```bash
-git clone https://github.com/your-username/xmemo.git
+git clone https://github.com/daiaoki/xmemo.git
 ```
 
 2. Chrome で `chrome://extensions` を開く
@@ -92,11 +96,15 @@ git clone https://github.com/your-username/xmemo.git
 - 外部サーバーへのデータ送信は一切ありません
 - アナリティクスやトラッキングもありません
 
-詳細は [プライバシーポリシー](docs/privacy-policy.md) をご覧ください。
+詳細は [プライバシーポリシー](https://daiaoki.github.io/xmemo/privacy-policy) をご覧ください。
 
 ### 開発
 
 ローカル開発手順は [docs/setup.md](docs/setup.md) を参照してください。
+
+### コントリビュート
+
+Issue や Pull Request は [GitHub](https://github.com/daiaoki/xmemo) で受け付けています。
 
 ### ライセンス
 

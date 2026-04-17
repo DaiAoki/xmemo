@@ -4,7 +4,7 @@ chrome.storage.onChanged.addListener((changes, area) => {
   chrome.tabs.query({ url: '*://*.x.com/*' }, (tabs) => {
     for (const tab of tabs) {
       chrome.tabs.sendMessage(tab.id, { type: 'XMEMO_DATA_CHANGED' }).catch(() => {
-        // content script がまだロードされていないタブは無視
+        // Ignore tabs where the content script is not yet loaded
       });
     }
   });
