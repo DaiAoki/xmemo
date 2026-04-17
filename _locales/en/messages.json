@@ -1,0 +1,84 @@
+{
+  "extName": {
+    "message": "xmemo"
+  },
+  "extDescription": {
+    "message": "Save personal memos about X (formerly Twitter) users and display them on the timeline."
+  },
+  "popupTitle": {
+    "message": "xmemo"
+  },
+  "labelHandle": {
+    "message": "@Username"
+  },
+  "placeholderHandle": {
+    "message": "username"
+  },
+  "labelMemo": {
+    "message": "Memo"
+  },
+  "placeholderMemo": {
+    "message": "Notes about this person..."
+  },
+  "btnSave": {
+    "message": "Save"
+  },
+  "btnUpdate": {
+    "message": "Update"
+  },
+  "btnCancel": {
+    "message": "Cancel"
+  },
+  "btnEdit": {
+    "message": "Edit"
+  },
+  "btnDelete": {
+    "message": "Delete"
+  },
+  "memoListTitle": {
+    "message": "Memos ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholderSearch": {
+    "message": "Search..."
+  },
+  "statusSaved": {
+    "message": "Saved"
+  },
+  "statusDeleted": {
+    "message": "Deleted memo for @$HANDLE$",
+    "placeholders": {
+      "handle": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorEmptyHandle": {
+    "message": "Please enter a username"
+  },
+  "errorEmptyMemo": {
+    "message": "Please enter a memo"
+  },
+  "errorInvalidHandle": {
+    "message": "Invalid username"
+  },
+  "emptyState": {
+    "message": "No memos yet"
+  },
+  "emptySearchResult": {
+    "message": "No results found"
+  },
+  "tooltipShowEdit": {
+    "message": "View / edit memo"
+  },
+  "tooltipAdd": {
+    "message": "Add memo"
+  },
+  "popoverPlaceholder": {
+    "message": "Enter a memo..."
+  }
+}

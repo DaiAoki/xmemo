@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+xmemo.zip
+
+# Internal docs
+docs/publish-guide.md
+docs/store-listing.md
+
+# Editor
+.idea/
+*.swp
+*.swo
+*~

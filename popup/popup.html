@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title" data-i18n="popupTitle"></h1>
+
+    <div class="form-section">
+      <label for="handle-input" data-i18n="labelHandle"></label>
+      <input type="text" id="handle-input" data-i18n-placeholder="placeholderHandle">
+
+      <label for="memo-input" data-i18n="labelMemo"></label>
+      <textarea id="memo-input" rows="4" data-i18n-placeholder="placeholderMemo"></textarea>
+
+      <div class="form-actions">
+        <button id="save-btn" class="btn btn-primary" data-i18n="btnSave"></button>
+        <button id="cancel-btn" class="btn btn-secondary" style="display: none;" data-i18n="btnCancel"></button>
+      </div>
+      <div id="status-msg" class="status-msg"></div>
+    </div>
+
+    <div class="list-section">
+      <div class="list-header">
+        <span id="memo-count"></span>
+        <input type="text" id="search-input" data-i18n-placeholder="placeholderSearch">
+      </div>
+      <div id="memo-list" class="memo-list"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

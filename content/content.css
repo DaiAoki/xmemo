@@ -1,0 +1,158 @@
+/* Memo icon (shown on all users) */
+.xmemo-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 28px;
+  margin-left: 4px;
+  padding: 0 6px;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  flex-shrink: 0;
+  opacity: 0.5;
+  transition: opacity 0.15s, background-color 0.15s;
+  vertical-align: middle;
+  user-select: none;
+  background: transparent;
+}
+
+.xmemo-icon:hover {
+  opacity: 1;
+  background: rgba(29, 155, 240, 0.1);
+}
+
+.xmemo-icon.xmemo-has-memo {
+  opacity: 0.85;
+}
+
+.xmemo-icon.xmemo-has-memo:hover {
+  opacity: 1;
+  background: rgba(29, 155, 240, 0.1);
+}
+
+/* Popover */
+.xmemo-popover {
+  position: fixed;
+  z-index: 9999;
+  width: 300px;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  pointer-events: auto;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.15s, transform 0.15s;
+  display: none;
+}
+
+.xmemo-popover.xmemo-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.xmemo-popover-header {
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.xmemo-popover-textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  line-height: 1.5;
+  resize: vertical;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.xmemo-popover-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.xmemo-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.xmemo-btn-save {
+  background: #1d9bf0;
+  color: #fff;
+}
+
+.xmemo-btn-save:hover {
+  background: #1a8cd8;
+}
+
+.xmemo-btn-delete {
+  background: none;
+  color: #f4212e;
+  padding: 6px 10px;
+}
+
+.xmemo-btn-delete:hover {
+  background: rgba(244, 33, 46, 0.1);
+}
+
+.xmemo-popover-meta {
+  margin-top: 6px;
+  font-size: 11px;
+  opacity: 0.5;
+}
+
+/* Dark theme (default for X) */
+.xmemo-popover.xmemo-dark {
+  background: #1a1a2e;
+  color: #e1e1e1;
+  border: 1px solid #333;
+}
+
+.xmemo-popover.xmemo-dark .xmemo-popover-header {
+  color: #1d9bf0;
+}
+
+.xmemo-popover.xmemo-dark .xmemo-popover-textarea {
+  background: #192734;
+  color: #e1e1e1;
+  border: 1px solid #38444d;
+}
+
+.xmemo-popover.xmemo-dark .xmemo-popover-textarea:focus {
+  border-color: #1d9bf0;
+}
+
+/* Light theme */
+.xmemo-popover.xmemo-light {
+  background: #ffffff;
+  color: #0f1419;
+  border: 1px solid #cfd9de;
+}
+
+.xmemo-popover.xmemo-light .xmemo-popover-header {
+  color: #1d9bf0;
+}
+
+.xmemo-popover.xmemo-light .xmemo-popover-textarea {
+  background: #f7f9f9;
+  color: #0f1419;
+  border: 1px solid #cfd9de;
+}
+
+.xmemo-popover.xmemo-light .xmemo-popover-textarea:focus {
+  border-color: #1d9bf0;
+}

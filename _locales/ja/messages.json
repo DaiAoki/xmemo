@@ -1,0 +1,84 @@
+{
+  "extName": {
+    "message": "xmemo"
+  },
+  "extDescription": {
+    "message": "X (旧Twitter) のユーザーについてメモを記録し、タイムラインで表示。「この人誰だっけ？」をなくす拡張機能。"
+  },
+  "popupTitle": {
+    "message": "xmemo"
+  },
+  "labelHandle": {
+    "message": "@ユーザー名"
+  },
+  "placeholderHandle": {
+    "message": "username"
+  },
+  "labelMemo": {
+    "message": "メモ"
+  },
+  "placeholderMemo": {
+    "message": "この人についてのメモ..."
+  },
+  "btnSave": {
+    "message": "保存"
+  },
+  "btnUpdate": {
+    "message": "更新"
+  },
+  "btnCancel": {
+    "message": "キャンセル"
+  },
+  "btnEdit": {
+    "message": "編集"
+  },
+  "btnDelete": {
+    "message": "削除"
+  },
+  "memoListTitle": {
+    "message": "メモ一覧 ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "placeholderSearch": {
+    "message": "検索..."
+  },
+  "statusSaved": {
+    "message": "保存しました"
+  },
+  "statusDeleted": {
+    "message": "@$HANDLE$ のメモを削除しました",
+    "placeholders": {
+      "handle": {
+        "content": "$1"
+      }
+    }
+  },
+  "errorEmptyHandle": {
+    "message": "ユーザー名を入力してください"
+  },
+  "errorEmptyMemo": {
+    "message": "メモを入力してください"
+  },
+  "errorInvalidHandle": {
+    "message": "無効なユーザー名です"
+  },
+  "emptyState": {
+    "message": "メモはまだありません"
+  },
+  "emptySearchResult": {
+    "message": "検索結果なし"
+  },
+  "tooltipShowEdit": {
+    "message": "メモを表示・編集"
+  },
+  "tooltipAdd": {
+    "message": "メモを追加"
+  },
+  "popoverPlaceholder": {
+    "message": "メモを入力..."
+  }
+}
